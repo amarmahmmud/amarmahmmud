@@ -1,60 +1,56 @@
 # Amar Mohammed
 
-### Practical AI and hardware for homes, shops and everyday Ethiopian conditions
+### I build practical AI, web and hardware products that work in the real world
 
-Co-founder of W.A.L.i. I build with AI coding tools and focus on solutions that work with weak internet, power cuts, ordinary computers and strong privacy needs.
-
-I am exploring face capture that works fairly across skin tones, while keeping human oversight at the center of every system.
+Co-founder of **W.A.L.i**, based in Ethiopia. I work across AI, web apps and connected devices, using AI coding tools to go from idea to working product. I care about technology that is simple to use, respects privacy and keeps working when conditions aren't perfect.
 
 ## Featured project: W.A.L.i
 
-**W.A.L.i** is an AI-assisted security platform for homes and shops. Cameras connect to a small local hub running on an ordinary laptop. Faces are matched locally, while only small events go to the cloud for an optional AI check. The owner receives an alert, but a human always decides.
+**An AI-assisted security platform for homes and shops.** Cameras connect to a small local hub that runs on an ordinary laptop. Faces are matched on the hub, small events go to the cloud, and the owner gets an alert. A person always makes the final decision.
 
 ```mermaid
 flowchart LR
-    Camera --> Hub["Local hub"]
-    Hub --> Cloud["Cloud check<br/>optional"]
-    Cloud --> Owner["Owner decides"]
+    A["Camera"] --> B["Local hub"]
+    B --> C["AI check<br/>(optional)"]
+    C --> D["Alert"]
+    D --> E["A person decides"]
 ```
 
-- Consent is managed per person.
-- Records can be deleted on request.
-- The interface supports English, Amharic and Arabic.
-- Built with Next.js, TypeScript, Supabase/Postgres and Python.
+- **Private by design:** local face matching, consent per person, delete on request
+- **Resilient:** built for weak internet and ordinary computers
+- **Multilingual:** English, Amharic and Arabic
+- **Built with:** Next.js, TypeScript, Supabase/Postgres, Python
 
-**Status:** Live web app and working hub prototype. Face matching has been tested with computer-made faces; real-site testing is still ahead. The source code is private.
+**Status:** live web app and working hub prototype. Face matching has been tested on computer-made faces; real-site testing is next. The source code is private.
 
-[Visit W.A.L.i](https://wali-flax.vercel.app)
+**[Visit W.A.L.i →](https://wali.et)**
 
-## Learning and AI data work
+## More projects
 
-Some of my work is in private repositories, so I describe it here at the idea level:
+| Project | What it does | Built with |
+|---|---|---|
+| **[Solar Tracker](https://github.com/amarmahmmud/memorygame01)** · [demo](https://solar-tracker-scene.netlify.app/) | Follows the sun using light sensors and motors, with a web dashboard for live and simulated data | ESP32, MicroPython, Next.js |
+| **[Fikram](https://github.com/amarmahmmud/Fikram)** | Turns uploaded documents into AI experts you can chat with | Next.js, React, Supabase |
+| **[Restaurant Management](https://github.com/amarmahmmud/virtual-restaurant-management)** | Runs orders, kitchen, payments and stock, with a role for each staff member | React, TypeScript, Firebase |
 
-- **Learning technology:** web and mobile tools for structured learning and education workflows, built with role-based features and cloud-connected services.
-- **AI data workflows:** exploring ways to collect and organize audio datasets for model fine-tuning and visual data for model training.
+I also build **learning and school management tools** in private repositories.
 
-For data work, important considerations include consent, privacy, data quality, representation, secure handling and clear intended use. These themes connect to my interest in practical AI for local conditions.
+## What I'm interested in
 
-## Other projects
-
-| Project | What it does | Tech | Link |
-|---|---|---|---|
-| **Solar Tracker** | ESP32 solar tracker with light sensors, motors, live sensor data and a web dashboard with live and simulation modes. | Next.js, TypeScript, ESP32, MicroPython | [Repository](https://github.com/amarmahmmud/memorygame01) · [Live demo](https://solar-tracker-scene.netlify.app/) |
-| **Fikram** | Web app for creating AI experts from uploaded documents. | Next.js, React, Supabase, AI APIs | [Repository](https://github.com/amarmahmmud/Fikram) |
-| **Restaurant Management** | Restaurant operations system with role-based workflows for staff. | React, TypeScript, Firebase, Vite | [Repository](https://github.com/amarmahmmud/virtual-restaurant-management) |
+- **AI that runs locally:** useful on everyday computers, with less data sent away
+- **Fair computer vision:** cameras and face capture that work well for every skin tone
+- **Better AI data:** audio and image datasets collected with consent and care
+- **Software meets hardware:** sensors, cameras and devices people can easily control
 
 ## Tech stack
 
-- **Frontend:** Next.js, React, TypeScript
-- **Backend:** Python, Supabase, PostgreSQL, Firebase
-- **Hardware:** ESP32, light sensors, stepper motors
-- **Cloud and data:** REST APIs, real-time data, local-first processing
-- **Tools:** AI coding tools
-
-## Exploring now
-
-Fair and practical face capture across every skin tone.
+| Area | Tools |
+|---|---|
+| **Web** | Next.js, React, TypeScript |
+| **Backend and data** | Python, Supabase, PostgreSQL, Firebase |
+| **AI** | Local face matching, AI APIs, document-based assistants |
+| **Hardware** | ESP32, light sensors, motors, IP cameras |
 
 ## Contact
 
-[Telegram: @ITQAN_1](https://t.me/ITQAN_1)
+Have an idea or want to work together? **[Message me on Telegram](https://t.me/ITQAN_1)**

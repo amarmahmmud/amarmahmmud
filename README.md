@@ -26,11 +26,20 @@ flowchart LR
 
 [Visit W.A.L.i](https://wali-flax.vercel.app)
 
+## Learning and AI data work
+
+Some of my work is in private repositories, so I describe it here at the idea level:
+
+- **Learning technology:** web and mobile tools for structured learning and education workflows, built with role-based features and cloud-connected services.
+- **AI data workflows:** exploring ways to collect and organize audio datasets for model fine-tuning and visual data for model training.
+
+For data work, important considerations include consent, privacy, data quality, representation, secure handling and clear intended use. These themes connect to my interest in practical AI for local conditions.
+
 ## Other projects
 
 | Project | What it does | Tech | Link |
 |---|---|---|---|
-| **Solar Tracker** | ESP32 solar tracker with light sensors, motors, live sensor data and a web dashboard with live and simulation modes. | Next.js, TypeScript, ESP32, MicroPython | [Repository](https://github.com/amarmahmmud/memorygame01) |
+| **Solar Tracker** | ESP32 solar tracker with light sensors, motors, live sensor data and a web dashboard with live and simulation modes. | Next.js, TypeScript, ESP32, MicroPython | [Repository](https://github.com/amarmahmmud/memorygame01) · [Live demo](https://solar-tracker-scene.netlify.app/) |
 | **Fikram** | Web app for creating AI experts from uploaded documents. | Next.js, React, Supabase, AI APIs | [Repository](https://github.com/amarmahmmud/Fikram) |
 | **Restaurant Management** | Restaurant operations system with role-based workflows for staff. | React, TypeScript, Firebase, Vite | [Repository](https://github.com/amarmahmmud/virtual-restaurant-management) |
 
